@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+
+  <!-- LOGIN -->
+  <div id="login" class="screen active fade">
+    <div class="card center">
+      <h2>Welcome 🤎</h2>
+      <input id="loginUser" placeholder="Username">
+      <input id="loginPass" type="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p onclick="switchScreen('signup')">Create account</p>
+    </div>
+  </div>
+
+  <!-- SIGNUP -->
+  <div id="signup" class="screen fade">
+    <div class="card center">
+      <h2>Sign Up</h2>
+      <input id="newUser" placeholder="Username">
+      <input id="newPass" type="password" placeholder="Password">
+      <select id="role">
+        <option value="senior">Senior</option>
+        <option value="helper">Helper</option>
+      </select>
+      <button onclick="signup()">Create</button>
+      <p onclick="switchScreen('login')">Back</p>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <div id="home" class="screen fade">
+    <div class="card center">
+      <h1>🤎 Connect Seniors</h1>
+      <p id="welcomeText"></p>
+      <div id="notif"></div>
+    </div>
+  </div>
+
+  <!-- REQUEST -->
+  <div id="help" class="screen fade">
+    <div class="card">
+      <h2>Request Help</h2>
+      <textarea id="helpText" placeholder="What do you need?"></textarea>
+      <button onclick="submitHelp()">Submit</button>
+    </div>
+
+    <div class="card">
+      <h3>Requests</h3>
+      <div id="requests"></div>
+    </div>
+  </div>
+
+  <!-- CHAT -->
+  <div id="chat" class="screen fade">
+    <div class="card">
+      <h2>Chat</h2>
+      <div id="chatBox" class="chat"></div>
+      <input id="chatInput" placeholder="Message...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <!-- PROFILE -->
+  <div id="profile" class="screen fade">
+    <div class="card center">
+      <h2>Profile</h2>
+      <p id="profileName"></p>
+      <p id="profileRole"></p>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <div id="nav" class="nav" style="display:none;">
+    <button onclick="switchScreen('home')">🏠</button>
+    <button onclick="switchScreen('help')">🛠️</button>
+    <button onclick="switchScreen('chat')">💬</button>
+    <button onclick="switchScreen('profile')">👤</button>
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
